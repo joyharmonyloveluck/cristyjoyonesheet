@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cristy Joy – Marketing & Video Production One-Sheet</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Marketing & Video Production one-sheet for Cristy Joy – content creator, UGC producer, and brand storyteller." />
+  <style>
+    :root {
+      --bg: #f6f6f8;
+      --card-bg: #ffffff;
+      --accent: #111827;
+      --accent-light: #4b5563;
+      --border: #e5e7eb;
+      --pill-bg: #e5e7eb;
+      --pill-text: #111827;
+      --link: #2563eb;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+        "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: #111827;
+      line-height: 1.6;
+      padding: 24px;
+    }
+
+    .page {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      padding: 28px 26px 30px;
+      box-shadow: 0 14px 40px rgba(15, 23, 42, 0.08);
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: flex-start;
+      margin-bottom: 24px;
+    }
+
+    .name-block {
+      flex: 1 1 260px;
+    }
+
+    .name-block h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 6px;
+    }
+
+    .name-block h2 {
+      font-size: 0.98rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--accent-light);
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .tagline {
+      font-size: 0.98rem;
+      color: #4b5563;
+    }
+
+    .meta {
+      flex: 0 0 auto;
+      font-size: 0.9rem;
+      text-align: right;
+    }
+
+    .meta a {
+      color: var(--link);
+      text-decoration: none;
+    }
+
+    .meta a:hover {
+      text-decoration: underline;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 18px 0 8px;
+    }
+
+    .pill {
+      font-size: 0.78rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      color: var(--pill-text);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-weight: 600;
+    }
+
+    section {
+      margin-top: 20px;
+    }
+
+    section h3 {
+      font-size: 0.96rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--accent-light);
+      margin-bottom: 8px;
+    }
+
+    section h4 {
+      font-size: 1.02rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1.4fr 1.2fr;
+      gap: 18px;
+      margin-top: 10px;
+    }
+
+    .grid p {
+      font-size: 0.92rem;
+      color: #374151;
+    }
+
+    ul {
+      list-style: none;
+      margin-top: 4px;
+    }
+
+    li {
+      font-size: 0.9rem;
+      color: #374151;
+      padding-left: 14px;
+      position: relative;
+      margin-bottom: 4px;
+    }
+
+    li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: #9ca3af;
+    }
+
+    .roles-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 6px;
+    }
+
+    .roles-list span {
+      font-size: 0.86rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #f9fafb;
+    }
+
+    .brands {
+      font-size: 0.88rem;
+      color: #4b5563;
+      margin-top: 6px;
+    }
+
+    .links-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .btn-link {
+      font-size: 0.86rem;
+      padding: 7px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #111827;
+      color: #f9fafb;
+      text-decoration: none;
+    }
+
+    .btn-link.light {
+      background: #f9fafb;
+      color: #111827;
+    }
+
+    .btn-link:hover {
+      opacity: 0.92;
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding: 16px;
+      }
+      .card {
+        padding: 22px 18px 24px;
+      }
+      header {
+        flex-direction: column;
+        text-align: left;
+      }
+      .meta {
+        text-align: left;
+      }
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <article class="card">
+      <header>
+        <div class="name-block">
+          <h1>Cristy Joy</h1>
+          <h2>Marketing & Video Production • UGC & Social Content</h2>
+          <p class="tagline">
+            Clean, professional storytelling for brands who care about connection.
+          </p>
+          <div class="pill-row">
+            <span class="pill">15+ Years Experience</span>
+            <span class="pill">Branded Reels & UGC</span>
+            <span class="pill">Organic Growth</span>
+          </div>
+        </div>
+        <div class="meta">
+          <div>📍 Los Angeles, CA</div>
+          <div>🌐 <a href="https://cristyjoy.com" target="_blank">cristyjoy.com</a></div>
+          <div>✉️ <a href="mailto:cristyupdates@proton.me">cristyupdates@proton.me</a></div>
+        </div>
+      </header>
+
+      <!-- Who I Am -->
+      <section>
+        <h3>Who I Am</h3>
+        <p style="font-size:0.92rem; color:#374151; margin-top:4px;">
+          I’m a marketing-minded video producer, editor, and UGC creator with 15+ years across
+          entertainment, digital campaigns, and live/experiential marketing. I blend creative
+          direction, story psychology, and social strategy to make content that feels human and
+          drives growth.
+        </p>
+      </section>
+
+      <!-- What I Do / Highlights / Roles -->
+      <section>
+        <div class="grid">
+          <div>
+            <h3>What I Do</h3>
+            <h4>Content & Video Production</h4>
+            <ul>
+              <li>Branded short-form & reels (TikTok, IG, YouTube Shorts)</li>
+              <li>UGC product videos, unboxings, lifestyle & direct-to-camera content</li>
+              <li>Storyboarding, shooting & editing (Premiere, Final Cut, DaVinci)</li>
+              <li>Hook & retention optimization for social & YouTube</li>
+            </ul>
+            <h4 style="margin-top:10px;">Marketing & Brand Strategy</h4>
+            <ul>
+              <li>Social content calendars & campaign concepts</li>
+              <li>Brand voice and messaging that feels authentic, not salesy</li>
+              <li>Organic growth focused on trust & repeat views</li>
+              <li>Light UX / landing page copy & funnel-friendly storytelling</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Selected Highlights</h3>
+            <ul>
+              <li>Grew TikTok from ~1K to 7K in 3 months with daily live and original series</li>
+              <li>Built a 70K+ YouTube audience; one video hit 1.2M+ views</li>
+              <li>Produced 300+ motivational, product, and intuitive videos across platforms</li>
+              <li>Ran digital campaigns achieving up to 100× growth in months</li>
+              <li>Supported broadcast clients (Oscars, Eurovision, NBA, UFC, Univision) in a technical role</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Best-Fit Roles</h3>
+            <div class="roles-list">
+              <span>Content Marketing Manager</span>
+              <span>Social Media Producer</span>
+              <span>UGC Creator</span>
+              <span>Video Editor / Producer</span>
+              <span>Creative Strategist</span>
+            </div>
+
+            <section style="margin-top:16px;">
+              <h3>Core Skills</h3>
+              <ul>
+                <li>Premiere Pro, Final Cut, DaVinci Resolve, After Effects</li>
+                <li>Short-form storytelling, hooks & retention</li>
+                <li>Brand messaging & content strategy</li>
+                <li>On-camera hosting & livestream engagement</li>
+                <li>High emotional intelligence & collaboration</li>
+              </ul>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <!-- Brands -->
+      <section>
+        <h3>Brands & Partners</h3>
+        <p class="brands">
+          Nintendo · Microsoft/Xbox · E3 & E3 Press Conference · Nickelodeon Kids’ Choice Awards ·
+          US Army · Dove · Nivea · Tylenol · Orville Redenbacher · Cirque du Soleil · Verizon ·
+          Office Depot · Jamba Juice · Simon Malls · VH1 · Maker Studios · Tom Green · David Zucker
+        </p>
+      </section>
+
+      <!-- Links / CTA -->
+      <section>
+        <h3>Links & Portfolio</h3>
+        <div class="links-row">
+          <a class="btn-link" href="https://cristyjoy.com" target="_blank">Website</a>
+          <a class="btn-link light" href="https://tiktok.com/@joyharmonyloveluck" target="_blank">TikTok</a>
+          <a class="btn-link light" href="https://youtube.com/cristyjoy" target="_blank">YouTube</a>
+          <a class="btn-link light" href="https://instagram.com/cjoyvibrancy" target="_blank">Instagram</a>
+          <a class="btn-link light" href="https://imdb.me/cristyjoy" target="_blank">IMDb</a>
+          <a class="btn-link light" href="https://linkedin.com/in/cristyjoy" target="_blank">LinkedIn</a>
+        </div>
+        <p style="font-size:0.88rem; color:#4b5563; margin-top:14px;">
+          Available for remote & hybrid roles, long-term collaborations, and high-impact UGC campaigns.
+        </p>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
